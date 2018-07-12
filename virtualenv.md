@@ -10,7 +10,7 @@ echo ". /anaconda3/etc/profile.d/conda.sh" >> ~/.bash_profile
 
 
 ***
-### Virtualenv
+### virtualenv
 
 http://virtualenvwrapper.readthedocs.io/en/latest/
 
