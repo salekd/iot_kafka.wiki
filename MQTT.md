@@ -1,3 +1,12 @@
+MQTT (MQ Telemetry Transport) is a machine-to-machine (M2M)/"Internet of Things" connectivity protocol.
+
+http://mqtt.org/
+
+
+
+***
+### Mosquitto
+
 https://mosquitto.org/
 
 https://mosquitto.org/man/mqtt-7.html
@@ -21,12 +30,16 @@ mosquitto_sub -t sensor/temperature
 mosquitto_pub -t sensor/temperature -m 42
 ```
 
-http://test.mosquitto.org/
+Publicly available Mosquitto MQTT server/broker: http://test.mosquitto.org/
 
 ```
 mosquitto_sub -h test.mosquitto.org -t "#" -v
 ```
 
-http://www.eclipse.org/paho/
 
-https://pypi.org/project/paho-mqtt/
+***
+### Eclipse Paho
+
+Implementation of MQTT and MQTT_SN protocols: http://www.eclipse.org/paho/
+
+Eclipse Paho MQTT Python client library: https://pypi.org/project/paho-mqtt/
