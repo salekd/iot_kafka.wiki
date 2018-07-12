@@ -12,6 +12,7 @@ https://docs.confluent.io/current/quickstart/cos-quickstart.html
 brew install librdkafka
 xcode-select --install
 pip install confluent-kafka
+pip install confluent-kafka[avro]
 ```
 
 ```
