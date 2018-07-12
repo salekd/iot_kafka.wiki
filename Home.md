@@ -1,1 +1,1 @@
-Welcome to the iot_kafka wiki!
+https://conda.io/docs/user-guide/getting-started.html
