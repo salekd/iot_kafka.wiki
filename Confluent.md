@@ -19,6 +19,11 @@ export PATH="/Users/davids/confluent-4.1.1/bin:$PATH"
 ```
 
 ```
+mkdir /Users/davids/confluent-4.1.1/var
+export CONFLUENT_CURRENT=/Users/davids/confluent-4.1.1/var
+```
+
+```
 #zookeeper-server-start /Users/davids/confluent-4.1.1/etc/kafka/zookeeper.properties
 #kafka-server-start /Users/davids/confluent-4.1.1/etc/kafka/server.properties
 #schema-registry-start /Users/davids/confluent-4.1.1/etc/schema-registry/schema-registry.properties
