@@ -2,13 +2,17 @@
 
 https://www.confluent.io/product/confluent-open-source/
 
-https://www.confluent.io/product/connectors/
+Source and sink connectors: https://www.confluent.io/product/connectors/
 
-https://www.confluent.io/blog/a-comprehensive-open-source-rest-proxy-for-kafka/
+Quickstart: https://docs.confluent.io/current/quickstart/cos-quickstart.html
 
-https://www.confluent.io/blog/introduction-to-apache-kafka-for-python-programmers/
+Example usage of REST Proxy for Kafka:
+* https://docs.confluent.io/current/kafka-rest/docs/intro.html
+* https://www.confluent.io/blog/a-comprehensive-open-source-rest-proxy-for-kafka/
 
-https://docs.confluent.io/current/quickstart/cos-quickstart.html
+Producers and consumers in Python:
+* https://github.com/confluentinc/confluent-kafka-python
+* https://www.confluent.io/blog/introduction-to-apache-kafka-for-python-programmers/
 
 ```
 brew install librdkafka
@@ -33,10 +37,6 @@ export CONFLUENT_CURRENT=/Users/davids/confluent-4.1.1/var
 #kafka-rest-start
 confluent start
 ```
-
-https://docs.confluent.io/current/kafka-rest/docs/intro.html
-
-https://github.com/confluentinc/confluent-kafka-python
 
 
 
