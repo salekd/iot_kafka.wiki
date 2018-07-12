@@ -32,3 +32,5 @@ confluent start
 ```
 
 https://docs.confluent.io/current/kafka-rest/docs/intro.html
+
+https://github.com/confluentinc/confluent-kafka-python
