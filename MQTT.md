@@ -1,4 +1,5 @@
 https://mosquitto.org/
+https://mosquitto.org/man/mqtt-7.html
 
 ```
 brew install mosquitto
@@ -17,4 +18,5 @@ http://test.mosquitto.org/
 mosquitto_sub -h test.mosquitto.org -t "#" -v
 ```
 
+http://www.eclipse.org/paho/
 https://pypi.org/project/paho-mqtt/
