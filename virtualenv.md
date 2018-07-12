@@ -35,4 +35,5 @@ deactivate
 ```
 pip install paho-mqtt
 pip freeze
+pip freeze > requirements.txt
 ```
