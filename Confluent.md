@@ -19,6 +19,7 @@ export PATH="/Users/davids/confluent-4.1.1/bin:$PATH"
 ```
 #zookeeper-server-start /Users/davids/confluent-4.1.1/etc/kafka/zookeeper.properties
 #kafka-server-start /Users/davids/confluent-4.1.1/etc/kafka/server.properties
+#schema-registry-start /Users/davids/confluent-4.1.1/etc/schema-registry/schema-registry.properties
 #kafka-rest-start
 confluent start
 ```
