@@ -46,6 +46,13 @@ confluent start
 
 
 ***
+### Avro
+
+https://avro.apache.org/
+
+
+
+***
 ### jq
 
 https://stedolan.github.io/jq/
