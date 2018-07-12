@@ -15,5 +15,12 @@ source /anaconda3/bin/virtualenvwrapper.sh
 
 ```
 mkvirtualenv iot_kafka
+lsvirtualenv
 workon iot_kafka
+deactivate
+```
+
+```
+pip install paho-mqtt
+pip freeze
 ```
