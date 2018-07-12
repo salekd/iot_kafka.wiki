@@ -1,4 +1,16 @@
+### Anaconda
+
 https://conda.io/docs/user-guide/getting-started.html
+
+```
+echo ". /anaconda3/etc/profile.d/conda.sh" >> ~/.bash_profile
+#echo "conda activate" >> ~/.bash_profile
+```
+
+
+
+***
+### Virtualenv
 
 http://virtualenvwrapper.readthedocs.io/en/latest/
 
