@@ -25,3 +25,5 @@ export PATH="/Users/davids/confluent-4.1.1/bin:$PATH"
 #kafka-rest-start
 confluent start
 ```
+
+https://docs.confluent.io/current/kafka-rest/docs/intro.html
