@@ -13,3 +13,12 @@ brew install librdkafka
 xcode-select --install
 pip install confluent-kafka
 ```
+
+```
+export PATH="/Users/davids/confluent-4.1.1/bin:$PATH"
+```
+
+```
+zookeeper-server-start /Users/davids/confluent-4.1.1/etc/kafka/zookeeper.properties
+kafka-server-start /Users/davids/confluent-4.1.1/etc/kafka/server.properties
+```
