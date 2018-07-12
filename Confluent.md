@@ -6,6 +6,8 @@ https://www.confluent.io/blog/a-comprehensive-open-source-rest-proxy-for-kafka/
 
 https://www.confluent.io/blog/introduction-to-apache-kafka-for-python-programmers/
 
+https://docs.confluent.io/current/quickstart/cos-quickstart.html
+
 ```
 brew install librdkafka
 xcode-select --install
