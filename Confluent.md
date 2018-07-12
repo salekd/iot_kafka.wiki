@@ -1,5 +1,3 @@
-### Confluent
-
 https://www.confluent.io/product/confluent-open-source/
 
 https://www.confluent.io/product/connectors/
