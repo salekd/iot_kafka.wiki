@@ -7,6 +7,7 @@ workon iot_kafka
 ***
 ### Ports
 
+--- | ---
 Mosquitto | 1883
 Kafka server | 9092
 Kafka schema registry | 8081
