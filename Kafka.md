@@ -50,6 +50,8 @@ confluent start
 
 https://avro.apache.org/
 
+Comparison of different data formats: https://medium.com/@stephane.maarek/introduction-to-schemas-in-apache-kafka-with-the-confluent-schema-registry-3bf55e401321
+
 
 
 ***
