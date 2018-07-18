@@ -1,10 +1,10 @@
-Installation https://docs.influxdata.com/influxdb/v1.6/introduction/installation/
+Installation: https://docs.influxdata.com/influxdb/v1.6/introduction/installation/
 
 https://docs.influxdata.com/influxdb/v1.6/introduction/getting-started/
 
-Basic concepts https://docs.influxdata.com/influxdb/v1.6/concepts/key_concepts/
+Basic concepts: https://docs.influxdata.com/influxdb/v1.6/concepts/key_concepts/
 
-Authentication and authorization https://docs.influxdata.com/influxdb/v1.6/administration/authentication_and_authorization/
+Authentication and authorization: https://docs.influxdata.com/influxdb/v1.6/administration/authentication_and_authorization/
 
 ```
 brew install influxdb
@@ -30,4 +30,12 @@ CREATE USER admin WITH PASSWORD 'admin' WITH ALL PRIVILEGES
 
 ```
 influx -username admin -password "admin"
+```
+
+```
+SHOW DATABASES
+USE plant_monitor
+SHOW MEASUREMENTS
+SHOW SERIES
+SELECT * FROM miflora
 ```
