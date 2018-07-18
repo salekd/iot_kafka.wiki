@@ -1,10 +1,10 @@
-https://docs.influxdata.com/influxdb/v1.6/introduction/installation/
+Installation https://docs.influxdata.com/influxdb/v1.6/introduction/installation/
 
 https://docs.influxdata.com/influxdb/v1.6/introduction/getting-started/
 
-https://docs.influxdata.com/influxdb/v1.6/concepts/key_concepts/
+Basic concepts https://docs.influxdata.com/influxdb/v1.6/concepts/key_concepts/
 
-https://docs.influxdata.com/influxdb/v1.6/administration/authentication_and_authorization/
+Authentication and authorization https://docs.influxdata.com/influxdb/v1.6/administration/authentication_and_authorization/
 
 ```
 brew install influxdb
