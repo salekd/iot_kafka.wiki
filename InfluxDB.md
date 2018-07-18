@@ -19,5 +19,9 @@ influx
 ```
 
 ```
-CREATE USER amdin WITH PASSWORD admin WITH ALL PRIVILEGES
+CREATE USER admin WITH PASSWORD 'admin' WITH ALL PRIVILEGES
+```
+
+```
+influx -username admin -password "admin"
 ```
